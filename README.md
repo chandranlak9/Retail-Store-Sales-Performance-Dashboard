@@ -1,3 +1,11 @@
 # Retail-Store-Sales-Performance-Dashboard-Excel
 
-Increased Sales Performance: Identify top-selling products and categories to improve overall store revenue.Better Inventory Management: Track fast-moving and slow-moving products to reduce stock shortages and excess inventory.Data-Driven Decision Making: Management can make decisions on pricing, promotions, and product placement based on actual sales data.Regional Sales Comparison: Compare sales performance across different regions and stores to identify high and low-performing locations.Customer Buying Pattern Analysis: Understand customer preferences and purchasing behavior to improve product offerings.Profitability Improvement: Identify high-profit and low-profit products to focus on more profitable items.Effective Discount Strategy: Analyze the impact of discounts on sales and profit to plan better offers.Seasonal Trend Identification: Detect monthly and seasonal sales trends to plan stock and marketing campaigns in advance.Reduced Business Loss: Early identification of declining products and regions helps in taking corrective action.
+1. Interactive Retail Sales Dashboard.
+2. Store-wise Sales Performance Report.
+3. Product Profitability Analysis.
+4. Monthly Sales Trend Analysis.
+5. Sales Growth Performance Report.
+6. Sales Target Achievement Report.
+7. Category-wise Profitability Insights.
+8. Identification of Top and Low-Performing Stores.
+9. Data-driven Retail Business Insights.
